@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marchés du matin</title>
+<meta name="claude:search" content="Application de bureau très lisible qui résume chaque matin les marchés financiers en grands caractères : une météo des marchés (soleil, nuages, pluie), six grandes cartes avec flèches vertes ou rouges et phrases simples, les nouvelles du jour et un bouton pour tout écouter à voix haute. Pensée pour les personnes âgées ou malvoyantes, avec réglage de la taille du texte et historique des jours précédents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--soft:light-dark(#eef2f6,#1d2126);--ink:light-dark(#0b0d0f,#f4f6f8);--mute:light-dark(#3d454d,#b9c2ca);--line:light-dark(#c9d1d8,#3a424a);--up:light-dark(#0f6b2e,#5fd37f);--upbg:light-dark(#e3f4e8,#143222);--dn:light-dark(#b3261e,#ff7a6e);--dnbg:light-dark(#fbe6e4,#3a1714);--key:light-dark(#0b57d0,#8ab4ff);--z:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html{font-size:calc(20px * var(--z));scroll-padding-top:90px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(1.4rem,3vw,2.6rem);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:1rem}
+header{background:var(--ink);color:var(--bg);app-region:drag}
+header .band{padding-block:.7rem;display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:space-between}
+header strong{font-size:1.2rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;app-region:no-drag}
+button,select{font:700 1rem "Atkinson Hyperlegible",Verdana,sans-serif;min-height:56px;min-width:56px;border-radius:12px;padding:0 1rem;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+select option{color:#0b0d0f;background:#fff}
+button.big{background:var(--key);border-color:var(--key);color:#fff;font-size:1.15rem;padding:0 1.4rem;display:inline-flex;gap:.6rem;align-items:center}
+:root:not([data-theme=light]) button.big{color:light-dark(#fff,#0b0d0f)}
+button svg{width:1.4em;height:1.4em;flex:none}
+:focus-visible{outline:4px solid var(--key);outline-offset:3px}
+.hero{background:var(--soft)}
+.heroin{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(1rem,4vw,3rem);align-items:center}
+@media(max-width:760px){.heroin{grid-template-columns:minmax(0,1fr)}}
+.wx svg{width:100%;max-width:340px;height:auto;display:block;margin:auto}
+.date{font-size:1.15rem;color:var(--mute);margin:0 0 .4rem;text-transform:none}
+.mood{font-size:clamp(1.3rem,2.4vw,1.6rem);font-weight:700;margin:0 0 .6rem}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:0 0 1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.card{border:3px solid var(--line);border-radius:18px;padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.4rem 1rem;align-items:center;background:var(--bg)}
+.card.up{border-color:var(--up);background:var(--upbg)}
+.card.dn{border-color:var(--dn);background:var(--dnbg)}
+.arrow{grid-row:span 3;width:3.4rem;height:3.4rem}
+.card.up .arrow{color:var(--up)}.card.dn .arrow{color:var(--dn)}.card .arrow{color:var(--mute)}
+.card .nm{font-size:1.25rem;font-weight:700;line-height:1.2}
+.card .tech{font-size:.85rem;color:var(--mute)}
+.card .say{font-size:1.15rem;font-weight:700}
+.card.up .say{color:var(--up)}.card.dn .say{color:var(--dn)}
+.card .lvl{grid-column:2;font-size:.95rem;color:var(--mute)}
+.news{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news li{border-left:8px solid var(--key);background:var(--soft);border-radius:0 14px 14px 0;padding:1rem 1.2rem}
+.news h3{font-size:1.3rem;margin-bottom:.35rem}
+.news p{margin:0;max-width:60ch}
+.news .src{font-size:.85rem;color:var(--mute);margin-top:.4rem}
+.agenda{list-style:none;margin:0;padding:0}
+.agenda li{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:1rem;padding:.8rem 0;border-bottom:2px solid var(--line);font-size:1.1rem}
+.agenda .h{font-weight:700;color:var(--key);font-size:1.25rem}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(1rem,4vw,3rem)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.synth{background:var(--ink);color:var(--bg)}
+.synth p{font-size:clamp(1.25rem,2.2vw,1.5rem);max-width:55ch;margin:0}
+.reading{outline:5px solid var(--key);outline-offset:4px}
+details{border:2px solid var(--line);border-radius:14px;padding:.2rem 1rem;margin-top:1rem}
+summary{font-weight:700;font-size:1.15rem;min-height:56px;display:flex;align-items:center;cursor:pointer}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute)}
+td.n{font-weight:700;white-space:nowrap}
+.tup{color:var(--up)}.tdn{color:var(--dn)}
+.sources{padding-left:1.2em;font-size:.9rem}
+.sources li{margin-bottom:.3rem}
+a{color:var(--key)}
+.note{color:var(--mute);font-size:.95rem;margin:.8rem 0 0}
+footer{border-top:3px solid var(--ink)}
+footer p{margin:0;font-size:.95rem;color:var(--mute)}
+[hidden]{display:none!important}
+@media(max-width:600px){html{font-size:calc(18px * var(--z))}table{font-size:.8rem}.stack thead{display:none}.stack tr{display:grid;padding-block:.5rem}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="band wrap">
+  <strong>Marchés du matin</strong>
+  <div class="tools">
+    <button id="zm" type="button" aria-label="Texte plus petit">A−</button>
+    <button id="zp" type="button" aria-label="Texte plus grand" style="font-size:1.3rem">A+</button>
+    <select id="jour" aria-label="Choisir le jour" disabled><option>Chargement…</option></select>
+  </div>
+</div></header>
+
+<main id="main">
+  <section class="hero band"><div class="wrap"><p class="mood" id="status">Chargement des nouvelles du matin…</p></div></section>
+</main>
+
+<script type="application/json" id="donnees">[{"date": "2026-12-14", "genere": "16h54", "titre": "Semaine de repli, rebond timide : tout le monde attend la BCE, la BoE et la BoJ", "note": "Clôtures du vendredi 11 décembre (week-end). Rapport généré l'après-midi, pas le matin.", "cles": [{"nom": "CAC 40", "niveau": "8 230,29", "var": "−0,37 %"}, {"nom": "S&P 500", "niveau": "7 066,17", "var": "+0,28 %"}, {"nom": "Nikkei 225", "niveau": "≈ 58 684", "var": "+1,9 %"}, {"nom": "Brent", "niveau": "84,77 $", "var": "−6,0 %"}, {"nom": "EUR/USD", "niveau": "1,0791", "var": "+0,21 %"}, {"nom": "US 10 ans", "niveau": "4,88 %", "var": "−5 pb"}], "indices": [{"nom": "CAC 40", "niveau": "8 230,29", "var": "−0,37 %", "note": "−1,40 % sur la semaine"}, {"nom": "Euro Stoxx 50", "niveau": "6 075,43", "var": "−0,74 %", "note": ""}, {"nom": "DAX", "niveau": "25 315,60", "var": "−1,13 %", "note": "Investing.com : 25 268,49 (−1,31 %)"}, {"nom": "FTSE 100", "niveau": "10 790,92", "var": "−0,79 %", "note": ""}, {"nom": "S&P 500", "niveau": "7 066,17", "var": "+0,28 %", "note": "−3,2 % sur la semaine"}, {"nom": "Nasdaq", "niveau": "23 587,96", "var": "+1,09 %", "note": "meilleure séance depuis début novembre"}, {"nom": "Dow Jones", "niveau": "48 993,88", "var": "−0,31 %", "note": "−3,5 % sur la semaine"}], "asie": [{"nom": "Nikkei 225", "niveau": "≈ 58 684", "var": "+1,9 %", "note": "autre source : 58 771,65 (+2,1 %) ; tankan meilleur"}, {"nom": "Hang Seng", "niveau": "22 332,37", "var": "+0,47 %", "note": ""}, {"nom": "Shanghai", "niveau": "≈ 3 632", "var": "+0,1 %", "note": ""}, {"nom": "Futures S&P 500", "niveau": "—", "var": "+0,2 %", "note": "avant l'ouverture"}, {"nom": "Futures Dow", "niveau": "—", "var": "+0,1 %", "note": ""}, {"nom": "Futures CAC 40", "niveau": "—", "var": "+0,2 %", "note": "CAC à 8 236,72 (+0,08 %) vers 15h58"}], "actifs": [{"nom": "EUR/USD", "niveau": "1,0791", "var": "+0,21 %", "note": "clôture 11/12"}, {"nom": "USD/JPY", "niveau": "161,37", "var": "−0,09 %", "note": "clôture 11/12"}, {"nom": "GBP/EUR", "niveau": "≈ 1,197", "var": "n.d.", "note": "calculé via GBP/USD 1,2918"}, {"nom": "OAT 10 ans", "niveau": "4,46 %", "var": "n.d.", "note": "écart OAT-Bund 132,5 pb"}, {"nom": "Bund 10 ans", "niveau": "3,12 %", "var": "−2 pb", "note": "autre source : 3,13 %"}, {"nom": "US 10 ans", "niveau": "4,88 %", "var": "−5 pb", "note": "11/12"}, {"nom": "Brent", "niveau": "84,77 $", "var": "−6,0 %", "note": "lundi matin ≈ 85,76 $ (+1,2 %)"}, {"nom": "WTI", "niveau": "77,20 $", "var": "−5,75 %", "note": "règlement 11/12"}, {"nom": "Or", "niveau": "≈ 3 704 $", "var": "−1,05 %", "note": "lundi, indicatif"}, {"nom": "Bitcoin", "niveau": "≈ 47 100–47 800 $", "var": "−1,6 %", "note": "lundi, indicatif"}, {"nom": "Ether", "niveau": "≈ 1 466 $", "var": "−1,0 %", "note": "lundi, indicatif"}], "actus": [{"titre": "Super-semaine de banques centrales", "texte": "BCE et BoE jeudi 17, BoJ vendredi 18. Hausse de 25 pb attendue pour la BCE (dépôt à 2,75 %) et la BoJ ; la BoE est incertaine (≈ 74 % de hausse selon LSEG, Barclays voit un statu quo à 4 %).", "source": "Investing.com, Morningstar/Alliance News, ABC Bourse"}, {"titre": "La Fed a remonté ses taux", "texte": "Hausse de 25 pb le 9 décembre, à 4,00–4,25 %. Forte baisse jeudi 10 (S&P 500 −2,9 %), rebond partiel vendredi grâce à la tech.", "source": "La Nación/AP, STL.News"}, {"titre": "Le pétrole chute de 6 % vendredi", "texte": "Espoirs de désescalade avec l'Iran après un vote de la Chambre des représentants, stocks US en hausse, demande chinoise plus faible. TotalEnergies −4,5 %. Léger rebond lundi.", "source": "Gulf News, mlq.ai, Boursorama"}, {"titre": "Le tankan japonais porte le Nikkei", "texte": "Le moral des grandes entreprises s'améliore : Nikkei ≈ +2 %, hausse de taux de la BoJ plus probable vendredi.", "source": "AP"}, {"titre": "Risque politique en France", "texte": "Deux motions de censure après le 49.3 sur le budget de la Sécurité sociale ; écart OAT-Bund vers 132 pb.", "source": "BFM Bourse, Idéal Investisseur"}], "agenda": [{"heure": "11h00", "evt": "Production industrielle zone euro (date incertaine : lundi ou mardi selon les sources)"}, {"heure": "14h30", "evt": "Discours d'Alberto Musalem (Fed)"}, {"heure": "17h30", "evt": "Adjudications de T-bills US à 13 et 26 semaines"}, {"heure": "Journée", "evt": "Aucun indicateur macro majeur selon AOF ; G20 à Miami (14–15/12)"}], "synthese": "Après une semaine de repli marquée par la hausse de taux de la Fed et la forte baisse de jeudi, le ton est prudent mais stabilisé : l'Asie rebondit, les futures sont légèrement positifs et Paris évolue autour de l'équilibre. Trois hausses de taux probables en fin de semaine (BCE, BoE, BoJ) maintiennent les rendements élevés et freinent l'appétit pour le risque. À surveiller : la décision de la BoE, la plus incertaine, la volatilité du pétrole liée à l'Iran et le risque politique français.", "sources": [{"label": "Boursorama – L'Europe finit dans le rouge (11/12)", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76"}, {"label": "Edge Consultancy – Europe Market Wrap 11 December", "url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"}, {"label": "STL.News – Closing report 11/12", "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"}, {"label": "AP – Asian shares mostly gain (14/12)", "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"}, {"label": "Globicus – Markets on December 11", "url": "https://globicus.com/daily-markets-2026-12-11/"}, {"label": "Idéal Investisseur – Écart OAT/Bund", "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"}, {"label": "mlq.ai – Oil settles at lowest since August", "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/"}, {"label": "FXStreet – Bitcoin, Gold, Oil (14/12)", "url": "https://fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201"}, {"label": "Investing.com – Central bank super week", "url": "https://ca.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5011696"}, {"label": "ABC Bourse – Agenda du 14 au 18 décembre", "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526"}]}]</script>
+<footer class="band"><div class="wrap">
+  <p>Ces informations sont générales : ce n'est pas un conseil pour acheter ou vendre. Elles sont rassemblées automatiquement chaque matin de semaine ; « n.d. » veut dire que le chiffre n'a pas été trouvé. Page mise à jour automatiquement chaque matin.</p>
+</div></footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = s => { const n = parseFloat(String(s ?? '').replace(/[−–]/g,'-').replace(',', '.').replace(/[^\d.+-]/g,'')); return isNaN(n) ? null : n; };
+const dir = s => { const n = pct(s); return n == null || n === 0 ? '' : n < 0 ? 'dn' : 'up'; };
+const fmtDate = d => { const [y,m,j] = String(d).split('-').map(Number); if(!y) return String(d); return new Date(y, m-1, j).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); };
+const safeUrl = u => /^https:\/\//.test(String(u||'')) ? String(u) : null;
+const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+
+const NAMES = [
+  ['cac','Bourse de Paris'],['euro stoxx','Grandes entreprises d\'Europe'],['dax','Bourse de Francfort'],['ftse','Bourse de Londres'],
+  ['s&p','Bourse de New York'],['nasdaq','Entreprises de la tech américaine'],['dow','Grandes entreprises américaines'],
+  ['nikkei','Bourse de Tokyo'],['hang seng','Bourse de Hong Kong'],['shanghai','Bourse de Shanghai'],
+  ['futures','Avant l\'ouverture'],['brent','Prix du pétrole'],['wti','Pétrole américain'],['or','Prix de l\'or'],['bitcoin','Bitcoin'],['ether','Ether (crypto)'],
+  ['eur/usd','L\'euro face au dollar'],['usd/jpy','Le dollar face au yen'],['gbp/eur','La livre face à l\'euro'],
+  ['oat','Taux d\'emprunt de la France'],['bund','Taux d\'emprunt de l\'Allemagne'],['us 10','Taux d\'emprunt des États-Unis']
+];
+const friendly = n => { const l = String(n||'').toLowerCase(); const f = NAMES.find(([k]) => k === 'or' ? l === 'or' || l.startsWith('or ') : l.startsWith(k) || (k==='futures' && l.includes(k))); return f ? (f[0]==='futures' ? 'Avant l\'ouverture : ' + String(n).replace(/futures/i,'').trim() : f[1]) : String(n||''); };
+const amount = v => String(v||'').replace(/^[+−–-]\s*/,'').replace(/\bpb\b/,'centièmes de point');
+const phrase = v => { const d = dir(v); return d === 'up' ? 'En hausse de ' + amount(v) : d === 'dn' ? 'En baisse de ' + amount(v) : (pct(v) === 0 ? 'Stable' : 'Pas de chiffre'); };
+
+const ARROW = {
+  up:'<svg class="arrow" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" opacity=".15"/><path d="M32 12 52 36H39v16H25V36H12z" fill="currentColor"/></svg>',
+  dn:'<svg class="arrow" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" opacity=".15"/><path d="M32 52 12 28h13V12h14v16h13z" fill="currentColor"/></svg>',
+  '':'<svg class="arrow" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" opacity=".15"/><path d="M12 26h40v12H12z" fill="currentColor"/></svg>'
+};
+const SUN = '<circle cx="110" cy="100" r="46" fill="#ffc21a"/><circle cx="110" cy="100" r="46" fill="none" stroke="#f29900" stroke-width="4"/>' + Array.from({length:10},(_,i)=>{const a=i*Math.PI/5,x1=110+62*Math.cos(a),y1=100+62*Math.sin(a),x2=110+82*Math.cos(a),y2=100+82*Math.sin(a);return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#f29900" stroke-width="9" stroke-linecap="round"/>`}).join('');
+const CLOUD = (x,y,s,fill) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M30 90a30 30 0 0 1 6-59 42 42 0 0 1 80-6 34 34 0 0 1 46 32 30 30 0 0 1-2 33z" fill="${fill}" stroke="#7b8794" stroke-width="4"/></g>`;
+const WEATHER = {
+  up:{t:'Beau temps sur les marchés', s:'La plupart des Bourses montent.', svg:`<svg viewBox="0 0 260 220" role="img" aria-label="Soleil">${SUN}${CLOUD(120,120,.6,'#ffffff')}</svg>`},
+  mid:{t:'Temps mitigé sur les marchés', s:'Certaines Bourses montent, d\'autres baissent.', svg:`<svg viewBox="0 0 260 220" role="img" aria-label="Soleil et nuages">${SUN}${CLOUD(60,70,1,'#ffffff')}</svg>`},
+  dn:{t:'Temps gris sur les marchés', s:'La plupart des Bourses baissent.', svg:`<svg viewBox="0 0 260 220" role="img" aria-label="Nuage et pluie">${CLOUD(40,30,1.1,'#cfd6dd')}${[70,110,150,190].map((x,i)=>`<line x1="${x}" y1="${150+(i%2)*10}" x2="${x-12}" y2="${185+(i%2)*10}" stroke="#2f7fd6" stroke-width="9" stroke-linecap="round"/>`).join('')}</svg>`}
+};
+function weather(r){
+  const v = [...(r.indices||[]), ...(r.asie||[])].map(x => pct(x.var)).filter(n => n != null && n !== 0);
+  const up = v.filter(n => n > 0).length / (v.length || 1);
+  return v.length ? (up >= .65 ? WEATHER.up : up <= .35 ? WEATHER.dn : WEATHER.mid) : WEATHER.mid;
+}
+
+let reports = [], current = null;
+
+function firstSentence(t){ const m = String(t||'').match(/^.*?[.!?](\s|$)/); return (m ? m[0] : String(t||'')).trim(); }
+
+function table(rows){
+  if(!rows?.length) return '';
+  return `<div class="scroll"><table class="stack"><thead><tr><th>Marché</th><th>Niveau</th><th>Variation</th><th>Remarque</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(friendly(x.nom))}<br><small>${esc(x.nom)}</small></td><td class="n">${esc(x.niveau)}</td><td class="n t${dir(x.var)}">${esc(x.var)}</td><td>${esc(x.note)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+function render(r){
+  current = r;
+  const w = weather(r);
+  const keys = r.cles?.length ? r.cles : [...(r.indices||[]), ...(r.asie||[])].slice(0,6);
+  $('#main').innerHTML = `
+  <section class="hero band"><div class="wrap">
+    <div class="heroin">
+      <div class="wx" data-id="meteo">${w.svg}</div>
+      <div>
+        <p class="date">${esc(fmtDate(r.date))}</p>
+        <p class="mood">${esc(w.t)}. ${esc(w.s)}</p>
+        <h1 data-id="titre">${esc(r.titre || firstSentence(r.synthese))}</h1>
+        <button class="big" id="listen" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Écouter les nouvelles</span></button>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>Les chiffres importants</h2>
+    <div class="cards">${keys.map((k,i)=>`<div class="card ${dir(k.var)}" data-id="c${i}">${ARROW[dir(k.var)]}<div class="nm">${esc(friendly(k.nom))}</div><div class="say">${esc(phrase(k.var))}</div><div class="lvl">${esc(k.nom)} : ${esc(k.niveau ?? 'n.d.')}</div></div>`).join('')}</div>
+    <p class="note">Flèche verte : ça monte. Flèche rouge : ça baisse. ${r.note ? esc(r.note) : ''}</p>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap two">
+    <div><h2>Ce qu'il faut savoir</h2>
+      <ol class="news">${(r.actus||[]).map((a,i)=>`<li data-id="a${i}"><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p>${a.source?`<div class="src">Source : ${esc(a.source)}</div>`:''}</li>`).join('') || '<li>Pas de nouvelles enregistrées.</li>'}</ol>
+    </div>
+    <div><h2>Au programme aujourd'hui</h2>
+      <ul class="agenda">${(r.agenda||[]).map(a=>`<li><span class="h">${esc(a.heure||'—')}</span><span>${esc(a.evt)}</span></li>`).join('') || '<li><span class="h">—</span><span>Rien de prévu.</span></li>'}</ul>
+    </div>
+  </div></section>
+
+  <section class="synth band"><div class="wrap" data-id="synth">
+    <h2>En résumé</h2>
+    <p>${esc(r.synthese || '')}</p>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <details><summary>Voir tous les chiffres en détail</summary>
+      <h3 style="margin:.6rem 0">Bourses</h3>${table([...(r.indices||[]), ...(r.asie||[])])}
+      <h3 style="margin:1rem 0 .6rem">Monnaies, taux, pétrole, or, crypto</h3>${table(r.actifs)}
+    </details>
+    <details><summary>Voir les sources</summary>
+      <ol class="sources">${(r.sources||[]).map(s=>{const u=safeUrl(s.url);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.label||u)}</a>`:esc(s.label)}</li>`}).join('')}</ol>
+    </details>
+  </div></section>`;
+  if(location.hash !== '#d' + r.date) history.replaceState(null, '', '#d' + r.date);
+  setupListen();
+}
+
+function script(r){
+  const keys = r.cles?.length ? r.cles : [];
+  const w = weather(r);
+  const lines = [{id:'meteo', text:`Bonjour. Voici les marchés du ${fmtDate(r.date)}. ${w.t}. ${w.s}`}];
+  if(r.titre) lines.push({id:'titre', text:r.titre});
+  keys.forEach((k,i) => lines.push({id:'c'+i, text:`${friendly(k.nom)} : ${phrase(k.var).toLowerCase()}.`.replace(/ − /g,' ')}));
+  (r.actus||[]).forEach((a,i) => lines.push({id:'a'+i, text:`${a.titre}. ${a.texte}`}));
+  if(r.synthese) lines.push({id:'synth', text:'En résumé. ' + r.synthese});
+  return lines.map(l => ({...l, text: l.text.replace(/\bpb\b/g,'centièmes de point').replace(/≈/g,'environ ').replace(/−/g,'moins ').slice(0,1900), language:'fr'}));
+}
+
+const synth = window.speechSynthesis || null;
+let speaking = false;
+function stopTalk(){ if(synth) synth.cancel(); speaking = false; document.querySelectorAll('.reading').forEach(e => e.classList.remove('reading')); const s = $('#listen span'); if(s) s.textContent = 'Écouter les nouvelles'; }
+function setupListen(){
+  const b = $('#listen'); if(!b) return;
+  if(!synth){ b.hidden = true; return; }
+  b.hidden = false;
+  b.onclick = () => {
+    if(speaking){ stopTalk(); return; }
+    synth.cancel();
+    const voice = synth.getVoices().find(v => /^fr(-|_|$)/i.test(v.lang));
+    const lines = script(current);
+    speaking = true; b.querySelector('span').textContent = 'Arrêter la lecture';
+    lines.forEach((l, i) => {
+      const u = new SpeechSynthesisUtterance(l.text);
+      u.lang = 'fr-FR'; u.rate = .9; if(voice) u.voice = voice;
+      u.onstart = () => {
+        document.querySelectorAll('.reading').forEach(e => e.classList.remove('reading'));
+        const el = document.querySelector(`[data-id="${CSS.escape(l.id)}"]`);
+        if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+      };
+      if(i === lines.length - 1){ u.onend = u.onerror = () => { if(speaking) stopTalk(); }; }
+      synth.speak(u);
+    });
+  };
+}
+function zoom(d){
+  const z = Math.min(1.6, Math.max(.85, (parseFloat(store.get('zoom')) || 1) + d));
+  store.set('zoom', String(z));
+  document.documentElement.style.setProperty('--z', z);
+}
+
+function fillSelect(){
+  const sel = $('#jour');
+  sel.innerHTML = reports.map(r => `<option value="${esc(r.date)}">${esc(fmtDate(r.date))}</option>`).join('');
+  sel.disabled = !reports.length;
+  if(current) sel.value = current.date;
+}
+
+function emptyState(text){
+  $('#main').innerHTML = `<section class="hero band"><div class="wrap"><h1>Pas encore de nouvelles</h1><p class="mood">${esc(text)}</p></div></section>`;
+}
+
+function start(){
+  zoom(0);
+  $('#zp').onclick = () => zoom(.15);
+  $('#zm').onclick = () => zoom(-.15);
+  let data = [];
+  try { data = JSON.parse(document.getElementById('donnees').textContent); } catch(e){ data = []; }
+  reports = (Array.isArray(data) ? data : []).filter(r => r && r.date).sort((a, b) => a.date < b.date ? 1 : -1);
+  if(!reports.length){ emptyState("Les premières nouvelles arriveront demain matin vers 8 heures."); return; }
+  const wanted = location.hash.startsWith('#d') ? location.hash.slice(2) : null;
+  render(reports.find(r => r.date === wanted) || reports[0]);
+  fillSelect();
+  $('#jour').addEventListener('change', e => { const r = reports.find(x => x.date === e.target.value); if(r){ stopTalk(); render(r); scrollTo(0,0); } });
+  window.addEventListener('hashchange', () => { const r = reports.find(x => '#d' + x.date === location.hash); if(r && r !== current){ stopTalk(); render(r); fillSelect(); } });
+}
+start();
+}
+</script>
+</body>
+</html>
