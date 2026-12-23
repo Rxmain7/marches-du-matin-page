@@ -15,6 +15,8 @@ Sources : Yahoo Finance (cours), Bundesbank (taux allemand à 10 ans).
 import csv
 import io
 import json
+import math
+import statistics
 import sys
 import time
 import urllib.parse
@@ -85,7 +87,23 @@ def par_jour(pts: list, tz: str) -> list:
     z, res = ZoneInfo(tz), {}
     for t, c in pts:
         res[datetime.fromtimestamp(t, z).strftime("%Y-%m-%d")] = arr(c)
-    return [[j, res[j]] for j in sorted(res)]
+    return nettoyer([[j, res[j]] for j in sorted(res)])
+
+
+def nettoyer(j: list) -> list:
+    """Retire les points aberrants de la source (ex. division du titre mal ajustée quelques jours) :
+    un cours divisé ou multiplié par 3 qui revient à son niveau en moins de 5 séances.
+    Un vrai décrochage, qui dure, est conservé."""
+    res, i = [], 0
+    while i < len(j):
+        if res and res[-1][1] > 0 and not 1 / 3 < j[i][1] / res[-1][1] < 3:
+            retour = next((k for k in range(i + 1, min(i + 6, len(j))) if .65 < j[k][1] / res[-1][1] < 1.5), None)
+            if retour:
+                i = retour
+                continue
+        res.append(j[i])
+        i += 1
+    return res
 
 
 def veille_de(jour: str) -> str:
@@ -143,7 +161,7 @@ def depuis(serie: list, debut: str):
     return ref
 
 
-def mesures(j: list, taux: bool) -> dict:
+def mesures(j: list, taux: bool, seances: int = 252) -> dict:
     """Performances (en %, ou en points pour un taux), moyennes mobiles et extrêmes sur un an."""
     if len(j) < 2:
         return {}
@@ -165,15 +183,19 @@ def mesures(j: list, taux: bool) -> dict:
         m["mm50"] = arr(sum(val[-50:]) / 50)
     if len(val) >= 200:
         m["mm200"] = arr(sum(val[-200:]) / 200)
+    if not taux and len(val) > 31 and min(val[-31:]) > 0:
+        # volatilité historique : écart type des rendements quotidiens sur 30 séances, annualisé
+        r = [math.log(b / a) for a, b in zip(val[-31:], val[-30:])]
+        m["vol"] = round(statistics.stdev(r) * math.sqrt(seances) * 100, 1)
     if len(un_an) > 100:
         m["haut"], m["bas"] = max(un_an), min(un_an)
     return {k: v for k, v in m.items() if v is not None}
 
 
 # ---------- Sentiment de marché ----------
-# Score de 0 (peur) à 100 (confiance) : moyenne de 4 composantes, chacune classée
-# par rapport à sa propre année écoulée (rang centile).
-NIVEAUX = [(25, "Peur extrême"), (45, "Peur"), (55, "Neutre"), (75, "Confiance"), (101, "Confiance extrême")]
+# Score de 0 (aversion au risque) à 100 (appétit pour le risque) : moyenne de 4 composantes,
+# chacune exprimée en rang centile sur un an glissant.
+NIVEAUX = [(25, "Forte aversion au risque"), (45, "Aversion au risque"), (55, "Neutre"), (75, "Appétit pour le risque"), (101, "Fort appétit pour le risque")]
 
 
 def fr(x: float, d: int = 1) -> str:
@@ -203,14 +225,14 @@ def sentiment(secteurs: list) -> dict:
             sc[k].append(100 - c if k == "vix" else c)
     der, b = {k: v[-1] for k, v in sc.items()}, bruts[-1]
 
-    def ecart(x, quoi, ref):
-        return f"Sur 20 jours, {quoi} font {fr(abs(x) * 100)} points de {'mieux' if x >= 0 else 'moins bien'} que {ref}."
+    def relatif(x, quoi, ref):
+        return f"{'Surperformance' if x >= 0 else 'Sous-performance'} {quoi} de {fr(abs(x) * 100)} point{'s' if abs(x) >= .02 else ''} {ref}, sur 20 séances."
 
     comp = [
-        {"nom": "Volatilité", "score": round(der["vix"]), "detail": f"VIX à {fr(vix[-1])}. Plus il est haut, plus les investisseurs sont inquiets."},
-        {"nom": "Élan de Wall Street", "score": round(der["elan"]), "detail": f"S&P 500 à {'+' if b['elan'] >= 0 else ''}{fr(b['elan'] * 100)} % de sa moyenne des 125 derniers jours."},
-        {"nom": "Actions ou valeurs refuges", "score": round(der["refuge"]), "detail": ecart(b["refuge"], "les actions", "les obligations d'État")},
-        {"nom": "Appétit pour le risque", "score": round(der["credit"]), "detail": ecart(b["credit"], "les obligations d'entreprises risquées", "les obligations d'État")},
+        {"nom": "Volatilité implicite", "score": round(der["vix"]), "detail": f"VIX à {fr(vix[-1])}. Composante inversée : une volatilité élevée pèse sur l'indice."},
+        {"nom": "Momentum", "score": round(der["elan"]), "detail": f"S&P 500 à {'+' if b['elan'] >= 0 else ''}{fr(b['elan'] * 100)} % de sa moyenne mobile 125 jours."},
+        {"nom": "Actions contre emprunts d'État", "score": round(der["refuge"]), "detail": relatif(b["refuge"], "des actions", "face aux emprunts d'État")},
+        {"nom": "Crédit à haut rendement", "score": round(der["credit"]), "detail": relatif(b["credit"], "du haut rendement", "face aux emprunts d'État")},
     ]
     score = sum(der.values()) / 4
     hist = [[j, round(sum(sc[k][n] for k in sc) / 4, 1)] for n, j in enumerate(jours[debut:])][-130:]
@@ -307,7 +329,7 @@ def main() -> int:
                 j = [[d, jours[d]] for d in sorted(jours)][-262:]
                 if not prec and len(j) > 1:
                     prec = j[-2][1]
-                item = {**base, "c": arr(c), "t": t, **mesures(j, taux)}
+                item = {**base, "c": arr(c), "t": t, **mesures(j, taux, 365 if x["groupe"] == "crypto" else 252)}
                 if prec:
                     item["p"] = arr(prec)
                 if s.get("start") and s.get("end"):

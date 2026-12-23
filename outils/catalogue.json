@@ -2012,12 +2012,12 @@
    "id": "XLK"
   },
   {
-   "nom": "Semi-conducteurs (puces)",
+   "nom": "Semi-conducteurs",
    "sym": "SOXX",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "iShares Semiconductor",
-   "mots": "secteur etf ishares semiconductor",
+   "mots": "secteur etf ishares semiconductor semi-conducteurs puces",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "SOXX"
@@ -2034,23 +2034,23 @@
    "id": "XLV"
   },
   {
-   "nom": "Énergie (pétrole, gaz)",
+   "nom": "Énergie",
    "sym": "XLE",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "Energy Select Sector SPDR",
-   "mots": "secteur etf energy select sector spdr",
+   "mots": "secteur etf energy select sector spdr énergie pétrole gaz",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "XLE"
   },
   {
-   "nom": "Banques et finance",
+   "nom": "Services financiers",
    "sym": "XLF",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "Financial Select Sector SPDR",
-   "mots": "secteur etf financial select sector spdr",
+   "mots": "secteur etf financial select sector spdr banques et finance",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "XLF"
@@ -2067,34 +2067,34 @@
    "id": "XLI"
   },
   {
-   "nom": "Défense et aéronautique",
+   "nom": "Aérospatiale et défense",
    "sym": "ITA",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "iShares U.S. Aerospace & Defense",
-   "mots": "secteur etf ishares u.s. aerospace & defense",
+   "mots": "secteur etf ishares u.s. aerospace & defense défense et aéronautique",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "ITA"
   },
   {
-   "nom": "Consommation (magasins, voitures, loisirs)",
+   "nom": "Consommation discrétionnaire",
    "sym": "XLY",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "Consumer Discretionary Select Sector SPDR",
-   "mots": "secteur etf consumer discretionary select sector spdr",
+   "mots": "secteur etf consumer discretionary select sector spdr consommation magasins voitures loisirs",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "XLY"
   },
   {
-   "nom": "Électricité et eau",
+   "nom": "Services aux collectivités",
    "sym": "XLU",
    "groupe": "secteur",
    "zone": "États-Unis",
    "fonds": "Utilities Select Sector SPDR",
-   "mots": "secteur etf utilities select sector spdr",
+   "mots": "secteur etf utilities select sector spdr électricité et eau",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "XLU"
@@ -2133,12 +2133,12 @@
    "id": "EXV4_DE"
   },
   {
-   "nom": "Énergie (pétrole, gaz)",
+   "nom": "Pétrole et gaz",
    "sym": "EXH1.DE",
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Oil & Gas",
-   "mots": "secteur etf ishares stoxx europe 600 oil & gas",
+   "mots": "secteur etf ishares stoxx europe 600 oil & gas énergie pétrole gaz",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXH1_DE"
@@ -2166,12 +2166,12 @@
    "id": "EXH5_DE"
   },
   {
-   "nom": "Industrie",
+   "nom": "Biens et services industriels",
    "sym": "EXH4.DE",
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Industrial Goods & Services",
-   "mots": "secteur etf ishares stoxx europe 600 industrial goods & services",
+   "mots": "secteur etf ishares stoxx europe 600 industrial goods & services industrie",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXH4_DE"
@@ -2188,34 +2188,34 @@
    "id": "EUDF_DE"
   },
   {
-   "nom": "Automobile",
+   "nom": "Automobile et équipementiers",
    "sym": "EXV5.DE",
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Automobiles & Parts",
-   "mots": "secteur etf ishares stoxx europe 600 automobiles & parts",
+   "mots": "secteur etf ishares stoxx europe 600 automobiles & parts automobile",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXV5_DE"
   },
   {
-   "nom": "Luxe et biens de consommation",
+   "nom": "Biens de consommation",
    "sym": "EXH7.DE",
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Personal & Household Goods",
-   "mots": "secteur etf ishares stoxx europe 600 personal & household goods",
+   "mots": "secteur etf ishares stoxx europe 600 personal & household goods luxe et biens de consommation",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXH7_DE"
   },
   {
-   "nom": "Électricité et eau",
+   "nom": "Services aux collectivités",
    "sym": "EXH9.DE",
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Utilities",
-   "mots": "secteur etf ishares stoxx europe 600 utilities",
+   "mots": "secteur etf ishares stoxx europe 600 utilities électricité et eau",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXH9_DE"
@@ -2237,7 +2237,7 @@
    "groupe": "secteur",
    "zone": "Europe",
    "fonds": "iShares STOXX Europe 600 Telecommunications",
-   "mots": "secteur etf ishares stoxx europe 600 telecommunications",
+   "mots": "secteur etf ishares stoxx europe 600 telecommunications télécoms télécommunications",
    "tz": "Europe/Berlin",
    "dev": "EUR",
    "id": "EXV2_DE"
@@ -2265,12 +2265,12 @@
    "id": "2B76_DE"
   },
   {
-   "nom": "Énergies propres",
+   "nom": "Énergies renouvelables",
    "sym": "ICLN",
    "groupe": "secteur",
    "zone": "Monde",
    "fonds": "iShares Global Clean Energy",
-   "mots": "secteur etf ishares global clean energy",
+   "mots": "secteur etf ishares global clean energy énergies propres",
    "tz": "America/New_York",
    "dev": "USD",
    "id": "ICLN"
