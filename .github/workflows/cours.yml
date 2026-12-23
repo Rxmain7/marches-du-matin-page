@@ -5,6 +5,8 @@ name: Cours
 
 on:
   workflow_dispatch:
+  push:                            # sécurité : chaque publication de la page relance aussi les cours
+    branches: [main]
   schedule:
     # Heures UTC. GitHub peut décaler un passage de quelques minutes.
     - cron: "7,27,47 5-21 * * 1-5"   # Europe et États-Unis : toutes les 20 minutes
