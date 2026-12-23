@@ -1,0 +1,2484 @@
+{
+ "_aide": "Instruments suivis par la page. « sym » : symbole Yahoo Finance. « groupe » : indice, secteur, action, fonds, devise, matiere, taux ou crypto. « pf » : ligne du portefeuille (nom et symbole seulement, jamais de quantité).",
+ "instruments": [
+  {
+   "nom": "CAC 40",
+   "sym": "^FCHI",
+   "groupe": "indice",
+   "zone": "France",
+   "mots": "paris bourse",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "FCHI"
+  },
+  {
+   "nom": "CAC Next 20",
+   "sym": "^CN20",
+   "groupe": "indice",
+   "zone": "France",
+   "mots": "paris",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "CN20"
+  },
+  {
+   "nom": "SBF 120",
+   "sym": "^SBF120",
+   "groupe": "indice",
+   "zone": "France",
+   "mots": "paris",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SBF120"
+  },
+  {
+   "nom": "Euro Stoxx 50",
+   "sym": "^STOXX50E",
+   "groupe": "indice",
+   "zone": "Europe",
+   "mots": "zone euro",
+   "tz": "Europe/Zurich",
+   "dev": "EUR",
+   "id": "STOXX50E"
+  },
+  {
+   "nom": "Stoxx Europe 600",
+   "sym": "^STOXX",
+   "groupe": "indice",
+   "zone": "Europe",
+   "mots": "",
+   "tz": "Europe/Zurich",
+   "dev": "EUR",
+   "id": "STOXX"
+  },
+  {
+   "nom": "DAX",
+   "sym": "^GDAXI",
+   "groupe": "indice",
+   "zone": "Allemagne",
+   "mots": "francfort",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "GDAXI"
+  },
+  {
+   "nom": "MDAX",
+   "sym": "^MDAXI",
+   "groupe": "indice",
+   "zone": "Allemagne",
+   "mots": "francfort moyennes",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "MDAXI"
+  },
+  {
+   "nom": "SDAX",
+   "sym": "^SDAXI",
+   "groupe": "indice",
+   "zone": "Allemagne",
+   "mots": "francfort petites",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "SDAXI"
+  },
+  {
+   "nom": "TecDAX",
+   "sym": "^TECDAX",
+   "groupe": "indice",
+   "zone": "Allemagne",
+   "mots": "francfort technologie",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "TECDAX"
+  },
+  {
+   "nom": "FTSE 100",
+   "sym": "^FTSE",
+   "groupe": "indice",
+   "zone": "Royaume-Uni",
+   "mots": "londres angleterre footsie",
+   "tz": "Europe/London",
+   "dev": "GBP",
+   "id": "FTSE"
+  },
+  {
+   "nom": "FTSE 250",
+   "sym": "^FTMC",
+   "groupe": "indice",
+   "zone": "Royaume-Uni",
+   "mots": "londres angleterre",
+   "tz": "Europe/London",
+   "dev": "GBP",
+   "id": "FTMC"
+  },
+  {
+   "nom": "BEL 20",
+   "sym": "^BFX",
+   "groupe": "indice",
+   "zone": "Belgique",
+   "mots": "bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "BFX"
+  },
+  {
+   "nom": "AEX",
+   "sym": "^AEX",
+   "groupe": "indice",
+   "zone": "Pays-Bas",
+   "mots": "amsterdam hollande",
+   "tz": "Europe/Amsterdam",
+   "dev": "EUR",
+   "id": "AEX"
+  },
+  {
+   "nom": "IBEX 35",
+   "sym": "^IBEX",
+   "groupe": "indice",
+   "zone": "Espagne",
+   "mots": "madrid",
+   "tz": "Europe/Madrid",
+   "dev": "EUR",
+   "id": "IBEX"
+  },
+  {
+   "nom": "FTSE MIB",
+   "sym": "FTSEMIB.MI",
+   "groupe": "indice",
+   "zone": "Italie",
+   "mots": "milan",
+   "tz": "Europe/Rome",
+   "dev": "EUR",
+   "id": "FTSEMIB_MI"
+  },
+  {
+   "nom": "SMI",
+   "sym": "^SSMI",
+   "groupe": "indice",
+   "zone": "Suisse",
+   "mots": "zurich",
+   "tz": "Europe/Zurich",
+   "dev": "CHF",
+   "id": "SSMI"
+  },
+  {
+   "nom": "PSI",
+   "sym": "PSI20.LS",
+   "groupe": "indice",
+   "zone": "Portugal",
+   "mots": "lisbonne",
+   "tz": "Europe/Lisbon",
+   "dev": "EUR",
+   "id": "PSI20_LS"
+  },
+  {
+   "nom": "ATX",
+   "sym": "^ATX",
+   "groupe": "indice",
+   "zone": "Autriche",
+   "mots": "vienne",
+   "tz": "Europe/Amsterdam",
+   "dev": "EUR",
+   "id": "ATX"
+  },
+  {
+   "nom": "ISEQ",
+   "sym": "^ISEQ",
+   "groupe": "indice",
+   "zone": "Irlande",
+   "mots": "dublin",
+   "tz": "Europe/Dublin",
+   "dev": "EUR",
+   "id": "ISEQ"
+  },
+  {
+   "nom": "OMX Stockholm 30",
+   "sym": "^OMX",
+   "groupe": "indice",
+   "zone": "Suède",
+   "mots": "stockholm",
+   "tz": "Europe/Stockholm",
+   "dev": "SEK",
+   "id": "OMX"
+  },
+  {
+   "nom": "OMX Copenhague 25",
+   "sym": "^OMXC25",
+   "groupe": "indice",
+   "zone": "Danemark",
+   "mots": "copenhague",
+   "tz": "America/New_York",
+   "dev": "DKK",
+   "id": "OMXC25"
+  },
+  {
+   "nom": "OMX Helsinki 25",
+   "sym": "^OMXH25",
+   "groupe": "indice",
+   "zone": "Finlande",
+   "mots": "helsinki",
+   "tz": "Europe/Stockholm",
+   "dev": "EUR",
+   "id": "OMXH25"
+  },
+  {
+   "nom": "OBX",
+   "sym": "OBX.OL",
+   "groupe": "indice",
+   "zone": "Norvège",
+   "mots": "oslo",
+   "tz": "Europe/Oslo",
+   "dev": "NOK",
+   "id": "OBX_OL"
+  },
+  {
+   "nom": "Athènes General",
+   "sym": "GD.AT",
+   "groupe": "indice",
+   "zone": "Grèce",
+   "mots": "athenes",
+   "tz": "Europe/Athens",
+   "dev": "EUR",
+   "id": "GD_AT"
+  },
+  {
+   "nom": "WIG 20",
+   "sym": "WIG20.WA",
+   "groupe": "indice",
+   "zone": "Pologne",
+   "mots": "varsovie",
+   "tz": "Europe/Warsaw",
+   "dev": "PLN",
+   "id": "WIG20_WA"
+  },
+  {
+   "nom": "BUX",
+   "sym": "^BUX.BD",
+   "groupe": "indice",
+   "zone": "Hongrie",
+   "mots": "budapest",
+   "tz": "Europe/Budapest",
+   "dev": "HUF",
+   "id": "BUX_BD"
+  },
+  {
+   "nom": "BIST 100",
+   "sym": "XU100.IS",
+   "groupe": "indice",
+   "zone": "Turquie",
+   "mots": "istanbul",
+   "tz": "Europe/Istanbul",
+   "dev": "TRY",
+   "id": "XU100_IS"
+  },
+  {
+   "nom": "S&P 500",
+   "sym": "^GSPC",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "new york wall street sp500 usa amerique",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "GSPC"
+  },
+  {
+   "nom": "Nasdaq Composite",
+   "sym": "^IXIC",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "new york tech technologie usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "IXIC"
+  },
+  {
+   "nom": "Nasdaq 100",
+   "sym": "^NDX",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "new york tech technologie usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "NDX"
+  },
+  {
+   "nom": "Dow Jones",
+   "sym": "^DJI",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "new york wall street usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "DJI"
+  },
+  {
+   "nom": "Russell 2000",
+   "sym": "^RUT",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "petites valeurs usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "RUT"
+  },
+  {
+   "nom": "S&P 400",
+   "sym": "^MID",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "moyennes valeurs usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "MID"
+  },
+  {
+   "nom": "S&P 100",
+   "sym": "^OEX",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "OEX"
+  },
+  {
+   "nom": "NYSE Composite",
+   "sym": "^NYA",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "new york usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "NYA"
+  },
+  {
+   "nom": "Philadelphia Semiconductor",
+   "sym": "^SOX",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "puces semi-conducteurs sox usa",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "SOX"
+  },
+  {
+   "nom": "VIX",
+   "sym": "^VIX",
+   "groupe": "indice",
+   "zone": "États-Unis",
+   "mots": "volatilité peur indice de la peur",
+   "tz": "America/Chicago",
+   "dev": "USD",
+   "id": "VIX"
+  },
+  {
+   "nom": "S&P/TSX",
+   "sym": "^GSPTSE",
+   "groupe": "indice",
+   "zone": "Canada",
+   "mots": "toronto",
+   "tz": "America/Toronto",
+   "dev": "CAD",
+   "id": "GSPTSE"
+  },
+  {
+   "nom": "Bovespa",
+   "sym": "^BVSP",
+   "groupe": "indice",
+   "zone": "Brésil",
+   "mots": "sao paulo ibovespa",
+   "tz": "America/Sao_Paulo",
+   "dev": "BRL",
+   "id": "BVSP"
+  },
+  {
+   "nom": "IPC Mexico",
+   "sym": "^MXX",
+   "groupe": "indice",
+   "zone": "Mexique",
+   "mots": "mexico",
+   "tz": "America/Mexico_City",
+   "dev": "MXN",
+   "id": "MXX"
+  },
+  {
+   "nom": "Nikkei 225",
+   "sym": "^N225",
+   "groupe": "indice",
+   "zone": "Japon",
+   "mots": "tokyo",
+   "tz": "Asia/Tokyo",
+   "dev": "JPY",
+   "id": "N225"
+  },
+  {
+   "nom": "Hang Seng",
+   "sym": "^HSI",
+   "groupe": "indice",
+   "zone": "Hong Kong",
+   "mots": "chine",
+   "tz": "Asia/Hong_Kong",
+   "dev": "HKD",
+   "id": "HSI"
+  },
+  {
+   "nom": "Hang Seng China Enterprises",
+   "sym": "^HSCE",
+   "groupe": "indice",
+   "zone": "Hong Kong",
+   "mots": "chine",
+   "tz": "Asia/Hong_Kong",
+   "dev": "HKD",
+   "id": "HSCE"
+  },
+  {
+   "nom": "Hang Seng Tech",
+   "sym": "HSTECH.HK",
+   "groupe": "indice",
+   "zone": "Hong Kong",
+   "mots": "chine technologie",
+   "tz": "Asia/Hong_Kong",
+   "dev": "",
+   "id": "HSTECH_HK"
+  },
+  {
+   "nom": "Shanghai Composite",
+   "sym": "000001.SS",
+   "groupe": "indice",
+   "zone": "Chine",
+   "mots": "shanghai",
+   "tz": "Asia/Shanghai",
+   "dev": "CNY",
+   "id": "000001_SS"
+  },
+  {
+   "nom": "CSI 300",
+   "sym": "000300.SS",
+   "groupe": "indice",
+   "zone": "Chine",
+   "mots": "shanghai shenzhen",
+   "tz": "Asia/Shanghai",
+   "dev": "CNY",
+   "id": "000300_SS"
+  },
+  {
+   "nom": "Shenzhen Component",
+   "sym": "399001.SZ",
+   "groupe": "indice",
+   "zone": "Chine",
+   "mots": "shenzhen",
+   "tz": "Asia/Shanghai",
+   "dev": "CNY",
+   "id": "399001_SZ"
+  },
+  {
+   "nom": "Kospi",
+   "sym": "^KS11",
+   "groupe": "indice",
+   "zone": "Corée du Sud",
+   "mots": "seoul",
+   "tz": "Asia/Seoul",
+   "dev": "KRW",
+   "id": "KS11"
+  },
+  {
+   "nom": "Kosdaq",
+   "sym": "^KQ11",
+   "groupe": "indice",
+   "zone": "Corée du Sud",
+   "mots": "seoul technologie",
+   "tz": "Asia/Seoul",
+   "dev": "KRW",
+   "id": "KQ11"
+  },
+  {
+   "nom": "Taiex",
+   "sym": "^TWII",
+   "groupe": "indice",
+   "zone": "Taïwan",
+   "mots": "taipei",
+   "tz": "Asia/Taipei",
+   "dev": "TWD",
+   "id": "TWII"
+  },
+  {
+   "nom": "Sensex",
+   "sym": "^BSESN",
+   "groupe": "indice",
+   "zone": "Inde",
+   "mots": "bombay mumbai",
+   "tz": "Asia/Kolkata",
+   "dev": "INR",
+   "id": "BSESN"
+  },
+  {
+   "nom": "Nifty 50",
+   "sym": "^NSEI",
+   "groupe": "indice",
+   "zone": "Inde",
+   "mots": "bombay mumbai",
+   "tz": "Asia/Kolkata",
+   "dev": "INR",
+   "id": "NSEI"
+  },
+  {
+   "nom": "Straits Times",
+   "sym": "^STI",
+   "groupe": "indice",
+   "zone": "Singapour",
+   "mots": "singapour",
+   "tz": "Asia/Singapore",
+   "dev": "SGD",
+   "id": "STI"
+  },
+  {
+   "nom": "KLCI",
+   "sym": "^KLSE",
+   "groupe": "indice",
+   "zone": "Malaisie",
+   "mots": "kuala lumpur",
+   "tz": "Asia/Kuala_Lumpur",
+   "dev": "MYR",
+   "id": "KLSE"
+  },
+  {
+   "nom": "Jakarta Composite",
+   "sym": "^JKSE",
+   "groupe": "indice",
+   "zone": "Indonésie",
+   "mots": "jakarta",
+   "tz": "Asia/Jakarta",
+   "dev": "IDR",
+   "id": "JKSE"
+  },
+  {
+   "nom": "SET",
+   "sym": "^SET.BK",
+   "groupe": "indice",
+   "zone": "Thaïlande",
+   "mots": "bangkok",
+   "tz": "Asia/Bangkok",
+   "dev": "THB",
+   "id": "SET_BK"
+  },
+  {
+   "nom": "PSEi",
+   "sym": "PSEI.PS",
+   "groupe": "indice",
+   "zone": "Philippines",
+   "mots": "manille",
+   "tz": "Asia/Manila",
+   "dev": "PHP",
+   "id": "PSEI_PS"
+  },
+  {
+   "nom": "S&P/ASX 200",
+   "sym": "^AXJO",
+   "groupe": "indice",
+   "zone": "Australie",
+   "mots": "sydney",
+   "tz": "Australia/Sydney",
+   "dev": "AUD",
+   "id": "AXJO"
+  },
+  {
+   "nom": "All Ordinaries",
+   "sym": "^AORD",
+   "groupe": "indice",
+   "zone": "Australie",
+   "mots": "sydney",
+   "tz": "Australia/Sydney",
+   "dev": "AUD",
+   "id": "AORD"
+  },
+  {
+   "nom": "NZX 50",
+   "sym": "^NZ50",
+   "groupe": "indice",
+   "zone": "Nouvelle-Zélande",
+   "mots": "wellington",
+   "tz": "Pacific/Auckland",
+   "dev": "NZD",
+   "id": "NZ50"
+  },
+  {
+   "nom": "TA-125",
+   "sym": "^TA125.TA",
+   "groupe": "indice",
+   "zone": "Israël",
+   "mots": "tel aviv",
+   "tz": "Asia/Jerusalem",
+   "dev": "ILS",
+   "id": "TA125_TA"
+  },
+  {
+   "nom": "Tadawul",
+   "sym": "^TASI.SR",
+   "groupe": "indice",
+   "zone": "Arabie saoudite",
+   "mots": "riyad",
+   "tz": "Asia/Riyadh",
+   "dev": "SAR",
+   "id": "TASI_SR"
+  },
+  {
+   "nom": "EGX 30",
+   "sym": "^CASE30",
+   "groupe": "indice",
+   "zone": "Égypte",
+   "mots": "le caire",
+   "tz": "Africa/Cairo",
+   "dev": "EGP",
+   "id": "CASE30"
+  },
+  {
+   "nom": "JSE Top 40",
+   "sym": "^J200.JO",
+   "groupe": "indice",
+   "zone": "Afrique du Sud",
+   "mots": "johannesburg",
+   "tz": "Africa/Johannesburg",
+   "dev": "ZAR",
+   "id": "J200_JO"
+  },
+  {
+   "nom": "MSCI World (fonds)",
+   "sym": "EUNL.DE",
+   "groupe": "indice",
+   "zone": "Monde",
+   "mots": "msci world ishares etf monde",
+   "pf": {
+    "nom": "iShares Core MSCI World",
+    "mots": [
+     "Wall Street",
+     "S&P 500",
+     "Dollar"
+    ],
+    "rang": 3
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EUNL_DE"
+  },
+  {
+   "nom": "MSCI Marchés émergents (fonds)",
+   "sym": "IS3N.DE",
+   "groupe": "indice",
+   "zone": "Monde",
+   "mots": "msci emerging emergents ishares etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "IS3N_DE"
+  },
+  {
+   "nom": "TOPIX (fonds)",
+   "sym": "1306.T",
+   "groupe": "indice",
+   "zone": "Japon",
+   "mots": "tokyo topix etf",
+   "tz": "Asia/Tokyo",
+   "dev": "JPY",
+   "id": "1306_T"
+  },
+  {
+   "nom": "Chili (fonds)",
+   "sym": "ECH",
+   "groupe": "indice",
+   "zone": "Chili",
+   "mots": "santiago ipsa etf",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ECH"
+  },
+  {
+   "nom": "Argentine (fonds)",
+   "sym": "ARGT",
+   "groupe": "indice",
+   "zone": "Argentine",
+   "mots": "buenos aires merval etf",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ARGT"
+  },
+  {
+   "nom": "US 3 mois",
+   "sym": "^IRX",
+   "groupe": "taux",
+   "zone": "États-Unis",
+   "mots": "taux bons du trésor",
+   "tz": "America/Chicago",
+   "dev": "USD",
+   "id": "IRX"
+  },
+  {
+   "nom": "US 5 ans",
+   "sym": "^FVX",
+   "groupe": "taux",
+   "zone": "États-Unis",
+   "mots": "taux obligations",
+   "tz": "America/Chicago",
+   "dev": "USD",
+   "id": "FVX"
+  },
+  {
+   "nom": "US 10 ans",
+   "sym": "^TNX",
+   "groupe": "taux",
+   "zone": "États-Unis",
+   "mots": "taux obligations trésor",
+   "tz": "America/Chicago",
+   "dev": "USD",
+   "id": "TNX"
+  },
+  {
+   "nom": "US 30 ans",
+   "sym": "^TYX",
+   "groupe": "taux",
+   "zone": "États-Unis",
+   "mots": "taux obligations",
+   "tz": "America/Chicago",
+   "dev": "USD",
+   "id": "TYX"
+  },
+  {
+   "nom": "EUR/USD",
+   "sym": "EURUSD=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro dollar",
+   "tz": "Europe/London",
+   "dev": "USD",
+   "id": "EURUSD_X"
+  },
+  {
+   "nom": "EUR/GBP",
+   "sym": "EURGBP=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro livre sterling",
+   "tz": "Europe/London",
+   "dev": "GBP",
+   "id": "EURGBP_X"
+  },
+  {
+   "nom": "EUR/JPY",
+   "sym": "EURJPY=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro yen",
+   "tz": "Europe/London",
+   "dev": "JPY",
+   "id": "EURJPY_X"
+  },
+  {
+   "nom": "EUR/CHF",
+   "sym": "EURCHF=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro franc suisse",
+   "tz": "Europe/London",
+   "dev": "CHF",
+   "id": "EURCHF_X"
+  },
+  {
+   "nom": "EUR/CNY",
+   "sym": "EURCNY=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro yuan",
+   "tz": "Europe/London",
+   "dev": "CNY",
+   "id": "EURCNY_X"
+  },
+  {
+   "nom": "EUR/CAD",
+   "sym": "EURCAD=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "euro dollar canadien",
+   "tz": "Europe/London",
+   "dev": "CAD",
+   "id": "EURCAD_X"
+  },
+  {
+   "nom": "USD/JPY",
+   "sym": "USDJPY=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "dollar yen",
+   "tz": "Europe/London",
+   "dev": "JPY",
+   "id": "USDJPY_X"
+  },
+  {
+   "nom": "GBP/USD",
+   "sym": "GBPUSD=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "livre sterling dollar",
+   "tz": "Europe/London",
+   "dev": "USD",
+   "id": "GBPUSD_X"
+  },
+  {
+   "nom": "GBP/EUR",
+   "sym": "GBPEUR=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "livre sterling euro",
+   "tz": "Europe/London",
+   "dev": "EUR",
+   "id": "GBPEUR_X"
+  },
+  {
+   "nom": "USD/CHF",
+   "sym": "USDCHF=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "dollar franc suisse",
+   "tz": "Europe/London",
+   "dev": "CHF",
+   "id": "USDCHF_X"
+  },
+  {
+   "nom": "USD/CNY",
+   "sym": "USDCNY=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "dollar yuan",
+   "tz": "Europe/London",
+   "dev": "CNY",
+   "id": "USDCNY_X"
+  },
+  {
+   "nom": "AUD/USD",
+   "sym": "AUDUSD=X",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "dollar australien",
+   "tz": "Europe/London",
+   "dev": "USD",
+   "id": "AUDUSD_X"
+  },
+  {
+   "nom": "Indice dollar",
+   "sym": "DX-Y.NYB",
+   "groupe": "devise",
+   "zone": "Devises",
+   "mots": "dxy dollar index",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "DX_Y_NYB"
+  },
+  {
+   "nom": "Brent",
+   "sym": "BZ=F",
+   "groupe": "matiere",
+   "zone": "Énergie",
+   "mots": "pétrole petrole oil",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "BZ_F"
+  },
+  {
+   "nom": "WTI",
+   "sym": "CL=F",
+   "groupe": "matiere",
+   "zone": "Énergie",
+   "mots": "pétrole petrole américain oil",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "CL_F"
+  },
+  {
+   "nom": "Gaz naturel (États-Unis)",
+   "sym": "NG=F",
+   "groupe": "matiere",
+   "zone": "Énergie",
+   "mots": "gaz henry hub",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "NG_F"
+  },
+  {
+   "nom": "Gaz naturel (Europe, TTF)",
+   "sym": "TTF=F",
+   "groupe": "matiere",
+   "zone": "Énergie",
+   "mots": "gaz ttf europe",
+   "tz": "America/New_York",
+   "dev": "EUR",
+   "id": "TTF_F"
+  },
+  {
+   "nom": "Or",
+   "sym": "GC=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "gold once métal précieux",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "GC_F"
+  },
+  {
+   "nom": "Argent",
+   "sym": "SI=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "silver métal précieux",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "SI_F"
+  },
+  {
+   "nom": "Platine",
+   "sym": "PL=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "platinum",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "PL_F"
+  },
+  {
+   "nom": "Palladium",
+   "sym": "PA=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "PA_F"
+  },
+  {
+   "nom": "Cuivre",
+   "sym": "HG=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "copper",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "HG_F"
+  },
+  {
+   "nom": "Aluminium",
+   "sym": "ALI=F",
+   "groupe": "matiere",
+   "zone": "Métaux",
+   "mots": "",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ALI_F"
+  },
+  {
+   "nom": "Blé",
+   "sym": "ZW=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "wheat céréales",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "ZW_F"
+  },
+  {
+   "nom": "Maïs",
+   "sym": "ZC=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "corn céréales",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "ZC_F"
+  },
+  {
+   "nom": "Soja",
+   "sym": "ZS=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "soybean",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "ZS_F"
+  },
+  {
+   "nom": "Café",
+   "sym": "KC=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "coffee",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "KC_F"
+  },
+  {
+   "nom": "Cacao",
+   "sym": "CC=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "cocoa chocolat",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "CC_F"
+  },
+  {
+   "nom": "Sucre",
+   "sym": "SB=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "sugar",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "SB_F"
+  },
+  {
+   "nom": "Coton",
+   "sym": "CT=F",
+   "groupe": "matiere",
+   "zone": "Agriculture",
+   "mots": "cotton",
+   "tz": "America/New_York",
+   "dev": "USX",
+   "id": "CT_F"
+  },
+  {
+   "nom": "Bitcoin",
+   "sym": "BTC-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "btc",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "BTC_USD"
+  },
+  {
+   "nom": "Ether",
+   "sym": "ETH-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "eth ethereum",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "ETH_USD"
+  },
+  {
+   "nom": "Solana",
+   "sym": "SOL-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "sol",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "SOL_USD"
+  },
+  {
+   "nom": "XRP",
+   "sym": "XRP-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "ripple",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "XRP_USD"
+  },
+  {
+   "nom": "BNB",
+   "sym": "BNB-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "binance",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "BNB_USD"
+  },
+  {
+   "nom": "Cardano",
+   "sym": "ADA-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "ada",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "ADA_USD"
+  },
+  {
+   "nom": "Dogecoin",
+   "sym": "DOGE-USD",
+   "groupe": "crypto",
+   "zone": "Crypto",
+   "mots": "doge",
+   "tz": "UTC",
+   "dev": "USD",
+   "id": "DOGE_USD"
+  },
+  {
+   "nom": "Accor",
+   "sym": "AC.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "hôtels",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "AC_PA"
+  },
+  {
+   "nom": "Air Liquide",
+   "sym": "AI.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "gaz industriels",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "AI_PA"
+  },
+  {
+   "nom": "Airbus",
+   "sym": "AIR.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "avion aéronautique",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "AIR_PA"
+  },
+  {
+   "nom": "ArcelorMittal",
+   "sym": "MT.AS",
+   "groupe": "action",
+   "zone": "Europe",
+   "mots": "acier",
+   "tz": "Europe/Amsterdam",
+   "dev": "EUR",
+   "id": "MT_AS"
+  },
+  {
+   "nom": "AXA",
+   "sym": "CS.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "assurance",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "CS_PA"
+  },
+  {
+   "nom": "BNP Paribas",
+   "sym": "BNP.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "banque",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "BNP_PA"
+  },
+  {
+   "nom": "Bouygues",
+   "sym": "EN.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "construction télécom",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "EN_PA"
+  },
+  {
+   "nom": "Bureau Veritas",
+   "sym": "BVI.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "BVI_PA"
+  },
+  {
+   "nom": "Capgemini",
+   "sym": "CAP.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "informatique",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "CAP_PA"
+  },
+  {
+   "nom": "Carrefour",
+   "sym": "CA.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "supermarché",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "CA_PA"
+  },
+  {
+   "nom": "Crédit Agricole",
+   "sym": "ACA.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "banque",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ACA_PA"
+  },
+  {
+   "nom": "Danone",
+   "sym": "BN.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "alimentation",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "BN_PA"
+  },
+  {
+   "nom": "Dassault Systèmes",
+   "sym": "DSY.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "logiciel",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "DSY_PA"
+  },
+  {
+   "nom": "Edenred",
+   "sym": "EDEN.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "tickets restaurant",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "EDEN_PA"
+  },
+  {
+   "nom": "Eiffage",
+   "sym": "FGR.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "construction",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "FGR_PA"
+  },
+  {
+   "nom": "Engie",
+   "sym": "ENGI.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "énergie électricité gaz",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ENGI_PA"
+  },
+  {
+   "nom": "EssilorLuxottica",
+   "sym": "EL.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "lunettes optique",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "EL_PA"
+  },
+  {
+   "nom": "Eurofins Scientific",
+   "sym": "ERF.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "laboratoire",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ERF_PA"
+  },
+  {
+   "nom": "Euronext",
+   "sym": "ENX.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "bourse",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ENX_PA"
+  },
+  {
+   "nom": "Hermès",
+   "sym": "RMS.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "luxe hermes",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "RMS_PA"
+  },
+  {
+   "nom": "Kering",
+   "sym": "KER.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "luxe gucci",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "KER_PA"
+  },
+  {
+   "nom": "Legrand",
+   "sym": "LR.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "électricité",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "LR_PA"
+  },
+  {
+   "nom": "L'Oréal",
+   "sym": "OR.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "cosmétique loreal",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "OR_PA"
+  },
+  {
+   "nom": "LVMH",
+   "sym": "MC.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "luxe louis vuitton",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "MC_PA"
+  },
+  {
+   "nom": "Michelin",
+   "sym": "ML.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "pneus",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ML_PA"
+  },
+  {
+   "nom": "Orange",
+   "sym": "ORA.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "télécom",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ORA_PA"
+  },
+  {
+   "nom": "Pernod Ricard",
+   "sym": "RI.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "alcool",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "RI_PA"
+  },
+  {
+   "nom": "Publicis",
+   "sym": "PUB.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "publicité",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "PUB_PA"
+  },
+  {
+   "nom": "Renault",
+   "sym": "RNO.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "automobile voiture",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "RNO_PA"
+  },
+  {
+   "nom": "Safran",
+   "sym": "SAF.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "aéronautique moteurs",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SAF_PA"
+  },
+  {
+   "nom": "Saint-Gobain",
+   "sym": "SGO.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "matériaux",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SGO_PA"
+  },
+  {
+   "nom": "Sanofi",
+   "sym": "SAN.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "pharmacie santé",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SAN_PA"
+  },
+  {
+   "nom": "Schneider Electric",
+   "sym": "SU.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "électricité",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SU_PA"
+  },
+  {
+   "nom": "Société Générale",
+   "sym": "GLE.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "banque",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "GLE_PA"
+  },
+  {
+   "nom": "Stellantis",
+   "sym": "STLAP.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "automobile peugeot fiat",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "STLAP_PA"
+  },
+  {
+   "nom": "STMicroelectronics",
+   "sym": "STMPA.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "puces semi-conducteurs",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "STMPA_PA"
+  },
+  {
+   "nom": "Thales",
+   "sym": "HO.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "défense",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "HO_PA"
+  },
+  {
+   "nom": "TotalEnergies",
+   "sym": "TTE.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "pétrole total",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "TTE_PA"
+  },
+  {
+   "nom": "Unibail-Rodamco-Westfield",
+   "sym": "URW.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "immobilier centres commerciaux",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "URW_PA"
+  },
+  {
+   "nom": "Veolia",
+   "sym": "VIE.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "eau déchets",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "VIE_PA"
+  },
+  {
+   "nom": "Vinci",
+   "sym": "DG.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "construction autoroutes",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "DG_PA"
+  },
+  {
+   "nom": "Dassault Aviation",
+   "sym": "AM.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "défense rafale avion",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "AM_PA"
+  },
+  {
+   "nom": "Air France-KLM",
+   "sym": "AF.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "avion compagnie",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "AF_PA"
+  },
+  {
+   "nom": "Alstom",
+   "sym": "ALO.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "train",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "ALO_PA"
+  },
+  {
+   "nom": "Soitec",
+   "sym": "SOI.PA",
+   "groupe": "action",
+   "zone": "France",
+   "mots": "semi-conducteurs puces",
+   "tz": "Europe/Paris",
+   "dev": "EUR",
+   "id": "SOI_PA"
+  },
+  {
+   "nom": "AB InBev",
+   "sym": "ABI.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "bière bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "ABI_BR"
+  },
+  {
+   "nom": "KBC",
+   "sym": "KBC.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "banque bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "KBC_BR"
+  },
+  {
+   "nom": "UCB",
+   "sym": "UCB.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "pharmacie bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "UCB_BR"
+  },
+  {
+   "nom": "Solvay",
+   "sym": "SOLB.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "chimie bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "SOLB_BR"
+  },
+  {
+   "nom": "Ageas",
+   "sym": "AGS.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "assurance bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "AGS_BR"
+  },
+  {
+   "nom": "Proximus",
+   "sym": "PROX.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "télécom bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "PROX_BR"
+  },
+  {
+   "nom": "Umicore",
+   "sym": "UMI.BR",
+   "groupe": "action",
+   "zone": "Belgique",
+   "mots": "matériaux bruxelles",
+   "tz": "Europe/Brussels",
+   "dev": "EUR",
+   "id": "UMI_BR"
+  },
+  {
+   "nom": "ASML",
+   "sym": "ASML.AS",
+   "groupe": "action",
+   "zone": "Pays-Bas",
+   "mots": "puces semi-conducteurs",
+   "tz": "Europe/Amsterdam",
+   "dev": "EUR",
+   "id": "ASML_AS"
+  },
+  {
+   "nom": "SAP",
+   "sym": "SAP.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "logiciel",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "SAP_DE"
+  },
+  {
+   "nom": "Siemens",
+   "sym": "SIE.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "industrie",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "SIE_DE"
+  },
+  {
+   "nom": "Allianz",
+   "sym": "ALV.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "assurance",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "ALV_DE"
+  },
+  {
+   "nom": "Deutsche Bank",
+   "sym": "DBK.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "banque",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "DBK_DE"
+  },
+  {
+   "nom": "Volkswagen",
+   "sym": "VOW3.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "automobile voiture",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "VOW3_DE"
+  },
+  {
+   "nom": "BMW",
+   "sym": "BMW.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "automobile voiture",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "BMW_DE"
+  },
+  {
+   "nom": "Mercedes-Benz",
+   "sym": "MBG.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "automobile voiture",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "MBG_DE"
+  },
+  {
+   "nom": "Rheinmetall",
+   "sym": "RHM.DE",
+   "groupe": "action",
+   "zone": "Allemagne",
+   "mots": "défense",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "RHM_DE"
+  },
+  {
+   "nom": "Nestlé",
+   "sym": "NESN.SW",
+   "groupe": "action",
+   "zone": "Suisse",
+   "mots": "alimentation nestle",
+   "tz": "Europe/Zurich",
+   "dev": "CHF",
+   "id": "NESN_SW"
+  },
+  {
+   "nom": "Novartis",
+   "sym": "NOVN.SW",
+   "groupe": "action",
+   "zone": "Suisse",
+   "mots": "pharmacie",
+   "tz": "Europe/Zurich",
+   "dev": "CHF",
+   "id": "NOVN_SW"
+  },
+  {
+   "nom": "Novo Nordisk",
+   "sym": "NOVO-B.CO",
+   "groupe": "action",
+   "zone": "Danemark",
+   "mots": "pharmacie ozempic",
+   "tz": "Europe/Copenhagen",
+   "dev": "DKK",
+   "id": "NOVO_B_CO"
+  },
+  {
+   "nom": "Apple",
+   "sym": "AAPL",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "iphone tech",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "AAPL"
+  },
+  {
+   "nom": "Microsoft",
+   "sym": "MSFT",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "tech windows",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "MSFT"
+  },
+  {
+   "nom": "Nvidia",
+   "sym": "NVDA",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "puces semi-conducteurs ia",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "NVDA"
+  },
+  {
+   "nom": "Alphabet (Google)",
+   "sym": "GOOGL",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "google tech",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "GOOGL"
+  },
+  {
+   "nom": "Amazon",
+   "sym": "AMZN",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "tech",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "AMZN"
+  },
+  {
+   "nom": "Meta (Facebook)",
+   "sym": "META",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "facebook instagram tech",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "META"
+  },
+  {
+   "nom": "Tesla",
+   "sym": "TSLA",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "automobile électrique",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "TSLA"
+  },
+  {
+   "nom": "Broadcom",
+   "sym": "AVGO",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "puces semi-conducteurs",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "AVGO"
+  },
+  {
+   "nom": "AMD",
+   "sym": "AMD",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "puces semi-conducteurs",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "AMD"
+  },
+  {
+   "nom": "Micron",
+   "sym": "MU",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "mémoire puces semi-conducteurs",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "MU"
+  },
+  {
+   "nom": "Intel",
+   "sym": "INTC",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "puces semi-conducteurs",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "INTC"
+  },
+  {
+   "nom": "Oracle",
+   "sym": "ORCL",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "logiciel tech",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ORCL"
+  },
+  {
+   "nom": "Netflix",
+   "sym": "NFLX",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "streaming",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "NFLX"
+  },
+  {
+   "nom": "Palantir",
+   "sym": "PLTR",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "logiciel ia",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "PLTR"
+  },
+  {
+   "nom": "JPMorgan Chase",
+   "sym": "JPM",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "banque",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "JPM"
+  },
+  {
+   "nom": "Berkshire Hathaway",
+   "sym": "BRK-B",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "buffett",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "BRK_B"
+  },
+  {
+   "nom": "Coca-Cola",
+   "sym": "KO",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "boisson",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "KO"
+  },
+  {
+   "nom": "McDonald's",
+   "sym": "MCD",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "restaurant",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "MCD"
+  },
+  {
+   "nom": "Walmart",
+   "sym": "WMT",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "supermarché",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "WMT"
+  },
+  {
+   "nom": "Eli Lilly",
+   "sym": "LLY",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "pharmacie",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "LLY"
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "sym": "JNJ",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "santé pharmacie",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "JNJ"
+  },
+  {
+   "nom": "ExxonMobil",
+   "sym": "XOM",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "pétrole",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XOM"
+  },
+  {
+   "nom": "Boeing",
+   "sym": "BA",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "avion aéronautique",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "BA"
+  },
+  {
+   "nom": "Visa",
+   "sym": "V",
+   "groupe": "action",
+   "zone": "États-Unis",
+   "mots": "paiement",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "V"
+  },
+  {
+   "nom": "Roche",
+   "sym": "RO.SW",
+   "groupe": "action",
+   "zone": "Suisse",
+   "mots": "pharmacie",
+   "tz": "Europe/Zurich",
+   "dev": "CHF",
+   "id": "RO_SW"
+  },
+  {
+   "nom": "Technologie",
+   "sym": "XLK",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Technology Select Sector SPDR",
+   "mots": "secteur etf technology select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLK"
+  },
+  {
+   "nom": "Semi-conducteurs (puces)",
+   "sym": "SOXX",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "iShares Semiconductor",
+   "mots": "secteur etf ishares semiconductor",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "SOXX"
+  },
+  {
+   "nom": "Santé",
+   "sym": "XLV",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Health Care Select Sector SPDR",
+   "mots": "secteur etf health care select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLV"
+  },
+  {
+   "nom": "Énergie (pétrole, gaz)",
+   "sym": "XLE",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Energy Select Sector SPDR",
+   "mots": "secteur etf energy select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLE"
+  },
+  {
+   "nom": "Banques et finance",
+   "sym": "XLF",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Financial Select Sector SPDR",
+   "mots": "secteur etf financial select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLF"
+  },
+  {
+   "nom": "Industrie",
+   "sym": "XLI",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Industrial Select Sector SPDR",
+   "mots": "secteur etf industrial select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLI"
+  },
+  {
+   "nom": "Défense et aéronautique",
+   "sym": "ITA",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "iShares U.S. Aerospace & Defense",
+   "mots": "secteur etf ishares u.s. aerospace & defense",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ITA"
+  },
+  {
+   "nom": "Consommation (magasins, voitures, loisirs)",
+   "sym": "XLY",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Consumer Discretionary Select Sector SPDR",
+   "mots": "secteur etf consumer discretionary select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLY"
+  },
+  {
+   "nom": "Électricité et eau",
+   "sym": "XLU",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Utilities Select Sector SPDR",
+   "mots": "secteur etf utilities select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLU"
+  },
+  {
+   "nom": "Immobilier",
+   "sym": "XLRE",
+   "groupe": "secteur",
+   "zone": "États-Unis",
+   "fonds": "Real Estate Select Sector SPDR",
+   "mots": "secteur etf real estate select sector spdr",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "XLRE"
+  },
+  {
+   "nom": "Technologie",
+   "sym": "EXV3.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Technology",
+   "mots": "secteur etf ishares stoxx europe 600 technology",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXV3_DE"
+  },
+  {
+   "nom": "Santé",
+   "sym": "EXV4.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Health Care",
+   "mots": "secteur etf ishares stoxx europe 600 health care",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXV4_DE"
+  },
+  {
+   "nom": "Énergie (pétrole, gaz)",
+   "sym": "EXH1.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Oil & Gas",
+   "mots": "secteur etf ishares stoxx europe 600 oil & gas",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXH1_DE"
+  },
+  {
+   "nom": "Banques",
+   "sym": "EXV1.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Banks",
+   "mots": "secteur etf ishares stoxx europe 600 banks",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXV1_DE"
+  },
+  {
+   "nom": "Assurance",
+   "sym": "EXH5.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Insurance",
+   "mots": "secteur etf ishares stoxx europe 600 insurance",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXH5_DE"
+  },
+  {
+   "nom": "Industrie",
+   "sym": "EXH4.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Industrial Goods & Services",
+   "mots": "secteur etf ishares stoxx europe 600 industrial goods & services",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXH4_DE"
+  },
+  {
+   "nom": "Défense",
+   "sym": "EUDF.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "WisdomTree Europe Defence",
+   "mots": "secteur etf wisdomtree europe defence",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EUDF_DE"
+  },
+  {
+   "nom": "Automobile",
+   "sym": "EXV5.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Automobiles & Parts",
+   "mots": "secteur etf ishares stoxx europe 600 automobiles & parts",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXV5_DE"
+  },
+  {
+   "nom": "Luxe et biens de consommation",
+   "sym": "EXH7.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Personal & Household Goods",
+   "mots": "secteur etf ishares stoxx europe 600 personal & household goods",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXH7_DE"
+  },
+  {
+   "nom": "Électricité et eau",
+   "sym": "EXH9.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Utilities",
+   "mots": "secteur etf ishares stoxx europe 600 utilities",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXH9_DE"
+  },
+  {
+   "nom": "Immobilier",
+   "sym": "EXI5.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Real Estate",
+   "mots": "secteur etf ishares stoxx europe 600 real estate",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXI5_DE"
+  },
+  {
+   "nom": "Télécoms",
+   "sym": "EXV2.DE",
+   "groupe": "secteur",
+   "zone": "Europe",
+   "fonds": "iShares STOXX Europe 600 Telecommunications",
+   "mots": "secteur etf ishares stoxx europe 600 telecommunications",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EXV2_DE"
+  },
+  {
+   "nom": "Robotique et intelligence artificielle",
+   "sym": "BOTZ",
+   "groupe": "secteur",
+   "zone": "Monde",
+   "fonds": "Global X Robotics & AI",
+   "mots": "secteur etf global x robotics & ai",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "BOTZ"
+  },
+  {
+   "nom": "Robotique et automatisation",
+   "sym": "2B76.DE",
+   "groupe": "secteur",
+   "zone": "Monde",
+   "fonds": "iShares Automation & Robotics",
+   "mots": "secteur etf ishares automation & robotics",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "2B76_DE"
+  },
+  {
+   "nom": "Énergies propres",
+   "sym": "ICLN",
+   "groupe": "secteur",
+   "zone": "Monde",
+   "fonds": "iShares Global Clean Energy",
+   "mots": "secteur etf ishares global clean energy",
+   "tz": "America/New_York",
+   "dev": "USD",
+   "id": "ICLN"
+  },
+  {
+   "nom": "Robeco Chinese Equities",
+   "sym": "LU0187077309.LU",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "Robeco Chinese Equities",
+    "mots": [
+     "Chine",
+     "Hang Seng",
+     "Shanghai",
+     "Asie"
+    ],
+    "rang": 0
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "LU0187077309_LU"
+  },
+  {
+   "nom": "Xtrackers MSCI World Technologie",
+   "sym": "XDWT.DE",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "Xtrackers MSCI World Technologie",
+    "mots": [
+     "Tech",
+     "Nvidia",
+     "Semi-conducteurs",
+     "Nasdaq"
+    ],
+    "rang": 1
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "XDWT_DE"
+  },
+  {
+   "nom": "Fidelity Global Technology",
+   "sym": "0P00015OFP.F",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "Fidelity Global Technology",
+    "mots": [
+     "Tech",
+     "Nvidia",
+     "Nasdaq"
+    ],
+    "rang": 2
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "0P00015OFP_F"
+  },
+  {
+   "nom": "Invesco Metaverse",
+   "sym": "XO10.MU",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "Invesco Metaverse",
+    "mots": [
+     "Tech",
+     "Nasdaq",
+     "Semi-conducteurs"
+    ],
+    "rang": 4
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "XO10_MU"
+  },
+  {
+   "nom": "VanEck Semi-conducteurs",
+   "sym": "VVSM.DE",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "VanEck Semi-conducteurs",
+    "mots": [
+     "Semi-conducteurs",
+     "Nvidia",
+     "puces",
+     "Micron"
+    ],
+    "rang": 5
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "VVSM_DE"
+  },
+  {
+   "nom": "JPMorgan Europe Equity Plus",
+   "sym": "JP5D.F",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "JPMorgan Europe Equity Plus",
+    "mots": [
+     "Europe",
+     "CAC 40",
+     "DAX",
+     "Euro Stoxx"
+    ],
+    "rang": 6
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "JP5D_F"
+  },
+  {
+   "nom": "VanEck Space Innovators",
+   "sym": "JEDI.DE",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "VanEck Space Innovators",
+    "mots": [
+     "Espace",
+     "Défense",
+     "spatial"
+    ],
+    "rang": 7
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "JEDI_DE"
+  },
+  {
+   "nom": "Robeco QI Marchés émergents",
+   "sym": "FHQV.F",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "Robeco QI Marchés émergents",
+    "mots": [
+     "émergents",
+     "Asie",
+     "Chine"
+    ],
+    "rang": 8
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "FHQV_F"
+  },
+  {
+   "nom": "First Trust Énergie propre (Clean Edge)",
+   "sym": "QCLN.DE",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "First Trust Énergie propre (Clean Edge)",
+    "mots": [
+     "énergie verte",
+     "renouvelable",
+     "solaire"
+    ],
+    "rang": 9
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "QCLN_DE"
+  },
+  {
+   "nom": "SPDR MSCI World (envisagé)",
+   "sym": "SPPW.DE",
+   "groupe": "fonds",
+   "zone": "Fonds",
+   "mots": "fonds etf",
+   "pf": {
+    "nom": "SPDR MSCI World (envisagé)",
+    "mots": [
+     "Wall Street",
+     "S&P 500",
+     "Dollar"
+    ],
+    "rang": 10
+   },
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "SPPW_DE"
+  },
+  {
+   "nom": "Allemagne 10 ans",
+   "sym": "BBK:DE10Y",
+   "groupe": "taux",
+   "zone": "Allemagne",
+   "mots": "taux bund obligations allemand",
+   "tz": "Europe/Berlin",
+   "dev": "",
+   "id": "DE10Y",
+   "source": "Bundesbank"
+  }
+ ]
+}

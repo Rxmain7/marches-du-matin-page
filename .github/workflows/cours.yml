@@ -1,0 +1,45 @@
+# Met à jour les cours de la page, sans ordinateur allumé.
+# Le résultat va sur la branche « cours » (un seul commit, remplacé à chaque passage),
+# que la page lit directement. La branche main et la page elle-même ne sont jamais modifiées.
+name: Cours
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Heures UTC. GitHub peut décaler un passage de quelques minutes.
+    - cron: "7,27,47 5-21 * * 1-5"   # Europe et États-Unis : toutes les 20 minutes
+    - cron: "17 0-4,22-23 * * 1-5"   # nuit, Asie : toutes les heures
+    - cron: "17 */4 * * 0,6"         # week-end : cryptomonnaies
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cours
+  cancel-in-progress: false
+
+jobs:
+  cours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reprendre les cours précédents
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: cours
+          path: avant
+      - name: Récupérer les cours
+        run: python3 outils/cours.py sortie avant
+      - name: Publier sur la branche cours
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd sortie
+          git init -q -b cours
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Cours du $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M')"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cours
