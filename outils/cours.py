@@ -61,6 +61,16 @@ def spark(symboles: list, periode: str, pas: str) -> dict:
     return res
 
 
+def fiche(symbole: str) -> tuple:
+    """Fuseau horaire et devise d'un instrument ajouté sans ces informations."""
+    try:
+        m = json.loads(lire(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbole)}?range=1d&interval=1d"))["chart"]["result"][0]["meta"]
+        return m.get("exchangeTimezoneName") or "Europe/Paris", m.get("currency") or ""
+    except Exception as e:
+        print(f"  fiche {symbole} : {e}", file=sys.stderr)
+        return "Europe/Paris", ""
+
+
 def points(d: dict) -> list:
     return [(t, c) for t, c in zip((d or {}).get("timestamp") or [], (d or {}).get("close") or []) if c is not None]
 
@@ -86,14 +96,19 @@ def veille_de(jour: str) -> str:
     return d.isoformat()
 
 
-def precedente(s: dict, c: float, jours: dict, jour: str, titre: bool):
+def precedente(s: dict, c: float, jours: dict, jour: str, titre: bool, crypto: bool):
     """Clôture précédente, d'après la source la plus sûre selon le type d'instrument.
 
     - Actions et fonds cotés : la clôture de la veille dans la série quotidienne, car la variation
       « fullday » inclut les échanges après clôture aux États-Unis.
+    - Cryptomonnaies : la veille à minuit, temps universel (elles cotent aussi le week-end) ; la
+      variation « fullday » porte sur 24 heures glissantes et ne correspond pas à la courbe du jour.
     - Autres : cours moins variation du jour. « previousClose » est parfois en retard d'une séance
       (New York, Sydney, Hong Kong…), il ne sert qu'en dernier recours.
     """
+    if crypto:
+        hier = (date.fromisoformat(jour) - timedelta(days=1)).isoformat()
+        return jours.get(hier) or s.get("previousClose") or s.get("chartPreviousClose")
     if titre and veille_de(jour) in jours:
         return jours[veille_de(jour)]
     if s.get("fulldayPrice") and s.get("fulldayChange") is not None:
@@ -235,6 +250,9 @@ def main() -> int:
         except (OSError, ValueError):
             return {}
 
+    for x in cat:
+        if not x.get("source") and ("tz" not in x or "dev" not in x):
+            x["tz"], x["dev"] = fiche(x["sym"])
     yahoo = [x["sym"] for x in cat if not x.get("source")]
     seance, cinq, an = spark(yahoo, "1d", "5m"), spark(yahoo, "5d", "30m"), spark(yahoo, "1y", "1d")
     if len(seance) < len(yahoo) / 2 or len(an) < len(yahoo) / 2:
@@ -259,7 +277,7 @@ def main() -> int:
         if x.get("source") == "Bundesbank":
             if len(de10) > 300:
                 j = de10[-262:]
-                t = int(datetime.fromisoformat(j[-1][0] + "T18:00:00+00:00").timestamp())
+                t = min(int(time.time()), int(datetime.fromisoformat(j[-1][0] + "T18:00:00+00:00").timestamp()))
                 item = {**base, "c": j[-1][1], "p": j[-2][1], "t": t, **mesures(j, True), "m": alleger([c for _, c in j[-64:]], 32)}
                 h = {"j": j, "l": de10[::5], "maj5": auj}
                 neufs += 1
@@ -284,7 +302,7 @@ def main() -> int:
                 jours = dict(map(tuple, neuf)) if len(neuf) > 20 else {**jours, **dict(map(tuple, neuf))}
                 jour = datetime.fromtimestamp(t, ZoneInfo(x["tz"])).strftime("%Y-%m-%d")
                 jours[jour] = arr(c)
-                prec = precedente(s, c, jours, jour, x["groupe"] in ("action", "secteur", "fonds") or "pf" in x)
+                prec = precedente(s, c, jours, jour, x["groupe"] in ("action", "secteur", "fonds") or "pf" in x, x["groupe"] == "crypto")
                 combler(jours, prec)
                 j = [[d, jours[d]] for d in sorted(jours)][-262:]
                 if not prec and len(j) > 1:

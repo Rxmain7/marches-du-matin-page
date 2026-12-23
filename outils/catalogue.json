@@ -647,6 +647,9 @@
    "groupe": "indice",
    "zone": "Monde",
    "mots": "msci world ishares etf monde",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "EUNL_DE",
    "pf": {
     "nom": "iShares Core MSCI World",
     "mots": [
@@ -655,10 +658,7 @@
      "Dollar"
     ],
     "rang": 3
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "EUNL_DE"
+   }
   },
   {
    "nom": "MSCI Marchés émergents (fonds)",
@@ -2281,6 +2281,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "LU0187077309_LU",
    "pf": {
     "nom": "Robeco Chinese Equities",
     "mots": [
@@ -2290,10 +2293,7 @@
      "Asie"
     ],
     "rang": 0
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "LU0187077309_LU"
+   }
   },
   {
    "nom": "Xtrackers MSCI World Technologie",
@@ -2301,6 +2301,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "XDWT_DE",
    "pf": {
     "nom": "Xtrackers MSCI World Technologie",
     "mots": [
@@ -2310,10 +2313,7 @@
      "Nasdaq"
     ],
     "rang": 1
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "XDWT_DE"
+   }
   },
   {
    "nom": "Fidelity Global Technology",
@@ -2321,6 +2321,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "0P00015OFP_F",
    "pf": {
     "nom": "Fidelity Global Technology",
     "mots": [
@@ -2329,10 +2332,7 @@
      "Nasdaq"
     ],
     "rang": 2
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "0P00015OFP_F"
+   }
   },
   {
    "nom": "Invesco Metaverse",
@@ -2340,6 +2340,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "XO10_MU",
    "pf": {
     "nom": "Invesco Metaverse",
     "mots": [
@@ -2348,10 +2351,7 @@
      "Semi-conducteurs"
     ],
     "rang": 4
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "XO10_MU"
+   }
   },
   {
    "nom": "VanEck Semi-conducteurs",
@@ -2359,6 +2359,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "VVSM_DE",
    "pf": {
     "nom": "VanEck Semi-conducteurs",
     "mots": [
@@ -2368,10 +2371,7 @@
      "Micron"
     ],
     "rang": 5
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "VVSM_DE"
+   }
   },
   {
    "nom": "JPMorgan Europe Equity Plus",
@@ -2379,6 +2379,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "JP5D_F",
    "pf": {
     "nom": "JPMorgan Europe Equity Plus",
     "mots": [
@@ -2388,10 +2391,7 @@
      "Euro Stoxx"
     ],
     "rang": 6
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "JP5D_F"
+   }
   },
   {
    "nom": "VanEck Space Innovators",
@@ -2399,6 +2399,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "JEDI_DE",
    "pf": {
     "nom": "VanEck Space Innovators",
     "mots": [
@@ -2407,10 +2410,7 @@
      "spatial"
     ],
     "rang": 7
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "JEDI_DE"
+   }
   },
   {
    "nom": "Robeco QI Marchés émergents",
@@ -2418,6 +2418,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "FHQV_F",
    "pf": {
     "nom": "Robeco QI Marchés émergents",
     "mots": [
@@ -2426,10 +2429,7 @@
      "Chine"
     ],
     "rang": 8
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "FHQV_F"
+   }
   },
   {
    "nom": "First Trust Énergie propre (Clean Edge)",
@@ -2437,6 +2437,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "QCLN_DE",
    "pf": {
     "nom": "First Trust Énergie propre (Clean Edge)",
     "mots": [
@@ -2445,10 +2448,7 @@
      "solaire"
     ],
     "rang": 9
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "QCLN_DE"
+   }
   },
   {
    "nom": "SPDR MSCI World (envisagé)",
@@ -2456,6 +2456,9 @@
    "groupe": "fonds",
    "zone": "Fonds",
    "mots": "fonds etf",
+   "tz": "Europe/Berlin",
+   "dev": "EUR",
+   "id": "SPPW_DE",
    "pf": {
     "nom": "SPDR MSCI World (envisagé)",
     "mots": [
@@ -2464,10 +2467,7 @@
      "Dollar"
     ],
     "rang": 10
-   },
-   "tz": "Europe/Berlin",
-   "dev": "EUR",
-   "id": "SPPW_DE"
+   }
   },
   {
    "nom": "Allemagne 10 ans",
